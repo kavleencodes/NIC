@@ -1,0 +1,55 @@
+.initiatives-section {
+    background-color: #f4f7fa;
+    padding: 60px 20px;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+  }
+  
+  .initiatives-heading {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #1f2937;
+    font-weight: bold;
+  }
+  
+  .initiatives-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+  }
+  
+  .initiative-card {
+    background: #ffffff;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+  }
+  
+  .initiative-card:hover {
+    transform: translateY(-8px);
+  }
+  
+  .initiative-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+  }
+  
+  .initiative-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 10px;
+  }
+  
+  .initiative-description {
+    font-size: 0.95rem;
+    color: #6b7280;
+    line-height: 1.6;
+  }
+  

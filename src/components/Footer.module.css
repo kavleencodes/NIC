@@ -1,0 +1,102 @@
+/* src/components/Footer.module.css */
+
+.footer {
+    background-color: #f9fafb;
+    padding: 40px 20px;
+    font-family: "Roboto", sans-serif;
+    color: #374151;
+  }
+  
+  .top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 30px;
+  }
+  
+  .column {
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  .column h4 {
+    font-size: 1.1rem;
+    color: #1e40af;
+    margin-bottom: 10px;
+  }
+  
+  .column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .column li {
+    margin-bottom: 8px;
+  }
+  
+  .column a {
+    text-decoration: none;
+    color: #374151;
+  }
+  
+  .column a:hover {
+    text-decoration: underline;
+  }
+  
+  .address {
+    font-style: normal;
+  }
+  
+  .bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #e5e7eb;
+    padding-top: 20px;
+    font-size: 0.9rem;
+  }
+  
+  .links {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .links a {
+    text-decoration: none;
+    color: #1e40af;
+  }
+  
+  .links a:hover {
+    text-decoration: underline;
+  }
+  
+  .accessibility {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.85rem;
+  }
+  
+  .accessibility button {
+    background: none;
+    border: none;
+    color: #374151;
+    cursor: pointer;
+    padding: 2px 6px;
+    font-size: 0.85rem;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+  }
+  
+  .accessibility button:hover {
+    background-color: #e2e8f0;
+  }
+  
+  .copy {
+    flex: 1;
+    font-size: 0.9rem;
+  }
+  
